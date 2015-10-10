@@ -51,3 +51,11 @@ An owner can establish a chain of command. Here, CleaningBot must take orders fr
 The owner has given another human sub-ownership over ChairBot. Therefore that human can give orders to ChairBot, again, provided it doesn't contradict an order from GuardianBot or the owner and obeys the laws.
 
 [[images/ownership-example.png]]
+
+##Bots and Agencies
+
+The most important component of any bot is its brain. A bot's brain may have one or more skill sets, which we will call agencies. There are navigation agents, natural language agents, driving agents, etc.
+
+An example. Let's say that the individual requires both oral and injected medications. We own two robots: a GuardianBot, which has a humanoid form and general knowledge on the care of a human being, and a NurseBot, which has a humanoid form and medical knowledge and special appendages designed to administer injections. Having both robots is desirable in this scenario because we need NurseBot's knowledge and specialized tools to handle the medication duties.
+
+Now let's say that the only medications needed are oral. In this case GuardianBot has the necessary appendages and dexterity to administer medications. However, we would really like him to know about medicine so he can be aware of any symptoms of side effects and other concerns. So we would install the pharmaceutical agency in GuardianBot's brain. We've now greatly increased the usefulness of our GuardianBot.
