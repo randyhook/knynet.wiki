@@ -12,6 +12,6 @@ Also note that SensoryProcessor is not part of the individual sensor units. In t
 
 SensoryData is raw data obtained from the environment. SensoryEncoded is SensoryData after it has been processed by the Brain's agencies.
 
-[[images/sensorydata-and-sensory-encoded.png]]
+[[images/sensorydata-and-sensoryencoded.png]]
 
 SensoryData is sent to the Brain (1). This data is then used by any of the Brain's agencies that are interested (2). For example, SensoryData obtained from an audio sensor may be of interest to both the general AudioAgency and the more specific NaturalLanguageAgency. The agencies process this data using their own particular methods and send back SensoryEncoded data to the Brain (3). For instance, the NaturalLanguageAgency could process the raw SensoryData into SpokenLanguage, which derives from SensoryEncoded. The Brain then takes this data and may do several things with it, one of which may be storing the data in its knowledge base (4).
