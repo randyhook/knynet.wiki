@@ -1,4 +1,4 @@
-#Concepts
+##System Architecture
 
 The following is a high level overview of how the various components of the network operate.
 
