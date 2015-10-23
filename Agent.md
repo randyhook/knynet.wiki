@@ -1,4 +1,4 @@
-##Brain Architecture
+##Architecture Overview
 
 [[images/agent-architecture.png]]
 
