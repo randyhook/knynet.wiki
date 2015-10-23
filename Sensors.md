@@ -1,6 +1,6 @@
 ##Sensor Overview
 
-Robots contain components to sense their environment, collectively classified as sensors. All incoming sensor data is packaged as an instance of the SensoryData class. In this way, the Brain class can handle each kind of data (audio, visual, etc.) in a standard manner.
+Robots contain components to sense their environment, collectively classified as sensors. All incoming sensor data is packaged as an instance of the SensoryData class. In this way, the Agent can handle each kind of data (audio, visual, etc.) in a standard manner.
 
 [[images/sensing-the-environment.png]]
 

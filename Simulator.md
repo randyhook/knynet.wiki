@@ -12,4 +12,4 @@ Scripts are set up to generate events for the simulation at specified times. Bec
 
 ##Supporting Simulator Classes
 
-Where needed, supporting Simulator classes will be derived from their real world counterparts and used during the simulation. For example, in the simulation we will be sending SensoryEncoded data instead of raw SensoryData directly to a Bot's Brain. Therefore, we derive SimBrain from Brain to handle this scenario. This allows us to develop algorithms for the real robots during the entire project and simply subclass for the simulator when necessary.
+Where needed, supporting Simulator classes will be derived from their real world counterparts and used during the simulation. For example, in the simulation we will be sending SensoryEncoded data instead of raw SensoryData directly to an Agent. Therefore, we derive SimAgent from Agent to handle this scenario. This allows us to develop algorithms for the real robots during the entire project and simply subclass for the simulator when necessary.
