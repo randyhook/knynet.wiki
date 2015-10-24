@@ -1,14 +1,14 @@
-[[images/class-diagram-agent-and-agency.png]]
-
 ##Agent and Agency
 
-[[images/class-diagram-sensorydata-and-sensoryencoded.png]]
+[[images/class-diagram-agent-and-agency.png]]
 
 ##SensoryData and SensoryEncoded
 
-[[images/class-diagram-simulator]]
+[[images/class-diagram-sensorydata-and-sensoryencoded.png]]
 
 ##Simulator Classes
+
+[[images/class-diagram-simulator.png]]
 
 The need for derived simulator classes revolves around the SensoryData class. In the real world, incoming sensor data from the environment will be processed by each sensor and packaged in a SensoryData object.
 
