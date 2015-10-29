@@ -20,6 +20,8 @@ A SimSensoryData class is therefore derived, and it consists of pseudo environme
 
 ##MemoryObserver
 
-[[images/class-diagram-memoryobserver.png]]
+[[images/class-diagram-observer-pattern.png]]
 
-The Simulator needs a way to display messages from activities taking place in several different areas. We make use of the Observer Pattern to get notified of these activities. The Memory in an Agent is used every time the Agent is exposed to any data, therefore, we derive Memory from our Observable class. The Simulator could possibly subscribe to several different kinds of Observables, therefore we derive from MemoryObserver, which lets Simulator know that it is receiving a notification from Memory instead of some other Observable. Thus, if you are a class and subscribe to Memory, you are aware that you will be receiving notifications in your update_from_memory method, filled with Memory specific data.
+The Simulator needs a way to display messages from activities taking place in several different areas. We make use of the Observer Pattern to get notified of these activities.
+
+Memory in an Agent is stored to every time the Agent is exposed to any data. This looks like a good place to generate notifications to Simulator, so we derive Memory from our Observable class. Simulator wants to be notified of activities inside of Memory so it derives from Observer and subscribes to Memory. When activity is performed in Memory, it notifies each of its subscribers by sending an ObservableNotification instance to them. The subscribers can then do what they want with the notification data.
