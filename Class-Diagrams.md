@@ -1,12 +1,12 @@
-##Agent and Agency
+## Agent and Agency
 
 [[images/class-diagram-agent-and-agency.png]]
 
-##SensoryData and SensoryEncoded
+## SensoryData and SensoryEncoded
 
 [[images/class-diagram-sensorydata-and-sensoryencoded.png]]
 
-##Simulator Classes
+## Simulator Classes
 
 [[images/class-diagram-simulator.png]]
 
@@ -18,7 +18,7 @@ We could feed the simulator pre-packaged SensoryData objects, but I am not yet t
 
 A SimSensoryData class is therefore derived, and it consists of pseudo environmental data. Simulated Agent and Agency classes are then derived so they can handle SimSensoryData. The SimAgents also have an update function, which real world agents would not, since they are updating in real time.
 
-##MemoryObserver
+## MemoryObserver
 
 [[images/class-diagram-observer-pattern.png]]
 

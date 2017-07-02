@@ -1,8 +1,8 @@
-#Welcome to the knynet wiki!
+# Welcome to the knynet wiki!
 
 This project aspires to develop a network of intelligent agents that is capable of giving people with disabilities more independence in their daily lives. The ultimate goal is to have the software embedded in agents as well as robotics, and all of the entities communicating with each other on a network. They will work together to provide care and assistance to individuals.
 
-##Reason for the project
+## Reason for the project
 
 My son Kenny, hence the name of the project, has multiple severe disabilities. One of the most severe impairments is his lack of muscle control. The only part of his body that he can control somewhat consistently is his head. He therefore cannot move independently in his wheelchair and cannot use the controls for a power chair, if he had one. He also speaks only a few words, so he uses a Tobii device (http://www.tobiidynavox.com/) with eye tracking to speak for him.
 

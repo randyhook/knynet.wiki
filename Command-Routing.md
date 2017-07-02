@@ -12,6 +12,6 @@ At this point, the Agent stores the SpokenLanguage in its Memory, even if the Co
 
 The Agent also passed on the SpokenLanguage to the DecisionEngine. The DecisionEngine determines if the command was addressed to the Agent and if so, consults the Laws and its KnowledgeBase to forumulate a Goal, which is to bring Kenny outside. Note that there are many more variables involved in Goal creation, like considering the Chain of Command, but for this example we are simplifying. The Goal is now part of the Agent's [Belief-Desire-Intention Model](https://en.wikipedia.org/wiki/Belief%E2%80%93desire%E2%80%93intention_software_model). The Agent is now ready to take action.
 
-###Simulator Note
+### Simulator Note
 
 In the simulation, we would send SpokenLanguage directly to SimAgent.
